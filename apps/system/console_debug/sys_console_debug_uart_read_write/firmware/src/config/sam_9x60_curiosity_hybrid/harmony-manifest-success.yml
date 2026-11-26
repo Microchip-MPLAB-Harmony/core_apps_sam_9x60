@@ -14,7 +14,7 @@ harmony_version: 1.7.0
 compiler: XC32 6.00
 
 modules:
-    - {name: "csp", version: "v3.26.2"}
+    - {name: "csp", version: "v3.26.1"}
     - {name: "core", version: "v3.17.1"}
     - {name: "bsp", version: "v3.26.0"}
 
