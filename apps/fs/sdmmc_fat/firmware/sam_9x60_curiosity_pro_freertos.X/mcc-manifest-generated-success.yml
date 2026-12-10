@@ -23,4 +23,4 @@ modules:
 - {name: filex, type: HARMONY, version: v6.4.0_rel}
 - {name: FreeRTOS-Kernel, type: HARMONY, version: V11.1.0}
 - {name: littlefs, type: HARMONY, version: v2.9.3}
-- {name: bsp, type: HARMONY, version: v3.25.0}
+- {name: bsp, type: HARMONY, version: v3.26.0}

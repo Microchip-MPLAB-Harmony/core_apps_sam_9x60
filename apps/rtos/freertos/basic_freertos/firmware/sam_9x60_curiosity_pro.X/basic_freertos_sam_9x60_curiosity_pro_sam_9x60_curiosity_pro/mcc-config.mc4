@@ -5,7 +5,7 @@ device: SAM9X60
 deviceLibrary: {}
 groupModules: []
 modules:
-- BSP_SAM_9X60_Evaluation_Kit
+- BSP_SAM_9X60_Curiosity_Pro
 - FreeRTOS
 - HarmonyCore
 - core

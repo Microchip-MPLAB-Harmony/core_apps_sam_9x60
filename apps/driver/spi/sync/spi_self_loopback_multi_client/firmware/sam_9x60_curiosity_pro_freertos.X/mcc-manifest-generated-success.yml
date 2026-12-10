@@ -21,4 +21,4 @@ modules:
 - {name: csp, type: HARMONY, version: v3.26.1}
 - {name: core, type: HARMONY, version: v3.17.1}
 - {name: FreeRTOS-Kernel, type: HARMONY, version: V11.1.0}
-- {name: bsp, type: HARMONY, version: v3.25.0}
+- {name: bsp, type: HARMONY, version: v3.26.0}

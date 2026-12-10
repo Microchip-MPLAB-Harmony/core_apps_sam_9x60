@@ -20,4 +20,4 @@ packs: {name: SAM9X6_DFP, version: 1.16.283}
 modules:
 - {name: csp, type: HARMONY, version: v3.26.1}
 - {name: core, type: HARMONY, version: v3.17.1}
-- {name: bsp, type: HARMONY, version: v3.25.0}
+- {name: bsp, type: HARMONY, version: v3.26.0}

@@ -246,7 +246,7 @@
                      displayName="usart_async_multi_instance_sam_9x60_curiosity_pro_freertos_sam_9x60_curiosity_pro_freertos"
                      projectFiles="true">
         <logicalFolder name="components" displayName="components" projectFiles="true">
-          <itemPath>usart_async_multi_instance_sam_9x60_curiosity_pro_freertos_sam_9x60_curiosity_pro_freertos/components/BSP_SAM_9X60_Evaluation_Kit.yml</itemPath>
+          <itemPath>usart_async_multi_instance_sam_9x60_curiosity_pro_freertos_sam_9x60_curiosity_pro_freertos/components/BSP_SAM_9X60_Curiosity_Pro.yml</itemPath>
           <itemPath>usart_async_multi_instance_sam_9x60_curiosity_pro_freertos_sam_9x60_curiosity_pro_freertos/components/core.yml</itemPath>
           <itemPath>usart_async_multi_instance_sam_9x60_curiosity_pro_freertos_sam_9x60_curiosity_pro_freertos/components/dbgu.yml</itemPath>
           <itemPath>usart_async_multi_instance_sam_9x60_curiosity_pro_freertos_sam_9x60_curiosity_pro_freertos/components/dfp.yml</itemPath>

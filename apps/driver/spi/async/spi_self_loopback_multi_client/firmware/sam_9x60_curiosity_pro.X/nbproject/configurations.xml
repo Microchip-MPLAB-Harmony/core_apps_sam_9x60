@@ -206,7 +206,7 @@
       <logicalFolder name="spi_async_self_loopback_multi_client_sam_9x60_curiosity_pro_sam_9x60_curiosity_pro" displayName="spi_async_self_loopback_multi_client_sam_9x60_curiosity_pro_sam_9x60_curiosity_pro" projectFiles="true">
         <itemPath>spi_async_self_loopback_multi_client_sam_9x60_curiosity_pro_sam_9x60_curiosity_pro/mcc-config.mc4</itemPath>
         <logicalFolder name="components" displayName="components" projectFiles="true">
-          <itemPath>spi_async_self_loopback_multi_client_sam_9x60_curiosity_pro_sam_9x60_curiosity_pro/components/BSP_SAM_9X60_Evaluation_Kit.yml</itemPath>
+          <itemPath>spi_async_self_loopback_multi_client_sam_9x60_curiosity_pro_sam_9x60_curiosity_pro/components/BSP_SAM_9X60_Curiosity_Pro.yml</itemPath>
           <itemPath>spi_async_self_loopback_multi_client_sam_9x60_curiosity_pro_sam_9x60_curiosity_pro/components/core.yml</itemPath>
           <itemPath>spi_async_self_loopback_multi_client_sam_9x60_curiosity_pro_sam_9x60_curiosity_pro/components/dfp.yml</itemPath>
           <itemPath>spi_async_self_loopback_multi_client_sam_9x60_curiosity_pro_sam_9x60_curiosity_pro/components/drv_spi.yml</itemPath>

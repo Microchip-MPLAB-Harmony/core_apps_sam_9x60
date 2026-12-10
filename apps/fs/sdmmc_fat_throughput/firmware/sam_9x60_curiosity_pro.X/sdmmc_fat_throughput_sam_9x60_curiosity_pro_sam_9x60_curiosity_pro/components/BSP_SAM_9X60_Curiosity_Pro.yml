@@ -1,17 +1,17 @@
 configVersion: 1.0.0
-componentName: BSP_SAM_9X60_Evaluation_Kit
+componentName: BSP_SAM_9X60_Curiosity_Pro
 coreVersion: 5.9.0
 device: SAM9X60
 library: []
 dependency:
 - dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
-  name: BSP_SAM_9X60_Evaluation_Kit
+  name: BSP_SAM_9X60_Curiosity_Pro
   type: module
   version: ''
 - dependencyPackage: ''
   name: bsp
   type: package
-  version: v3.25.0
+  version: v3.26.0
 customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
 data:
   attachments: {}
@@ -21,9 +21,9 @@ data:
     children:
     - children:
       - attributes:
-          id: BSP_SAM_9X60_Evaluation_Kit
-          x: '258'
-          y: '316'
+          id: BSP_SAM_9X60_Curiosity_Pro
+          x: '285'
+          y: '12'
         type: ElementPosition
       type: ElementPositions
     type: ComponentGraph
