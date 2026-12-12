@@ -1,0 +1,133 @@
+configVersion: 1.0.0
+componentName: drv_nand_flash
+coreVersion: 5.9.0
+device: SAM9X60D6K
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: drv_nand_flash
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.17.1
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: drv_nand_flash_NAND_CS_dependency
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: smc
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: smc_cs3
+            type: String
+          type: Attributes
+        type: DirectDependency
+      type: Attachments
+    type: drv_nand_flash
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: drv_nand_flash
+          x: '299'
+          y: '281'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    DRV_NAND_FLASH_CHIP_SELECT:
+      attributes:
+        id: DRV_NAND_FLASH_CHIP_SELECT
+        label: Chip Select
+      children:
+      - children:
+        - attributes:
+            id: drv_nand_flash
+            value: '3'
+          type: Dynamic
+        type: Values
+      type: Integer
+    DRV_NAND_FLASH_NUM_CLIENTS:
+      attributes:
+        id: DRV_NAND_FLASH_NUM_CLIENTS
+        label: Number of Clients
+      type: Integer
+    DRV_NAND_FLASH_PLIB:
+      attributes:
+        id: DRV_NAND_FLASH_PLIB
+        label: PLIB Used
+      children:
+      - children:
+        - attributes:
+            id: drv_nand_flash
+            value: SMC
+          type: Dynamic
+        type: Values
+      type: String
+    DRV_NAND_FLASH_PMECC_ENABLE:
+      attributes:
+        id: DRV_NAND_FLASH_PMECC_ENABLE
+        label: Enable Error Correction Code (PMECC)
+      type: Boolean
+    DRV_NAND_FLASH_TX_RX_DMA:
+      attributes:
+        id: DRV_NAND_FLASH_TX_RX_DMA
+        label: Use DMA for Transmit and Receive ?
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    DRV_NAND_FLASH_TX_RX_DMA_CHANNEL:
+      attributes:
+        id: DRV_NAND_FLASH_TX_RX_DMA_CHANNEL
+        label: DMA Channel For Transmit and Receive
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: drv_nand_flash
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    ERASE_BUFFER_SIZE:
+      attributes:
+        id: ERASE_BUFFER_SIZE
+        label: NAND Flash Erase Buffer Size
+      type: Integer
+    NAND_FLASH_PAGE_SIZE:
+      attributes:
+        id: NAND_FLASH_PAGE_SIZE
+        label: NAND Flash Page Size
+      type: Integer
+    START_ADDRESS:
+      attributes:
+        id: START_ADDRESS
+        label: NAND Flash Start Address
+      type: Hex
+  userData: {}
