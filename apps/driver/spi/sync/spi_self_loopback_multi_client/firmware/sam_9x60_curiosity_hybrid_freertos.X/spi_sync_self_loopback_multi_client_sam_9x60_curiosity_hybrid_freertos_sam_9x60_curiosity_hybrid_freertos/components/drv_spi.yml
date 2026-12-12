@@ -1,0 +1,25 @@
+configVersion: 1.0.0
+componentName: drv_spi
+coreVersion: 5.9.0
+device: SAM9X60D6K
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: drv_spi
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.17.1
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition: {}
+  symbols:
+    DRV_SPI_COMMON_MODE:
+      attributes:
+        id: DRV_SPI_COMMON_MODE
+        label: Driver Mode
+      type: Combo
+  userData: {}
