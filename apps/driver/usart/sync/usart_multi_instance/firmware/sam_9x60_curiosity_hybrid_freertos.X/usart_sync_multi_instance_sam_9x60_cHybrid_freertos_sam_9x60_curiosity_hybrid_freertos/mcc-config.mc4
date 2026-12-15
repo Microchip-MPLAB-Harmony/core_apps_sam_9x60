@@ -34,7 +34,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_9x60_curiosity_hybrid_freertos\ddram.ld
   hash: edbbe92f55903cea986840095598ace4461e382356fc5d3dae8caf9b7cb967d7
 - file: ..\src\config\sam_9x60_curiosity_hybrid_freertos\definitions.h
-  hash: 5edae2ade264a7a4c6838ee9de97fed775a6e73d5df9ec6f9f37d3fadd49df85
+  hash: 36e35fbbfddbe20b9d487d49779141330a569f08383a80e1e5713971f25c31b8
 - file: ..\src\config\sam_9x60_curiosity_hybrid_freertos\device.h
   hash: edb0dd0930e37e97a58a5f44b8573abb8666ee76e005531f68e75e3727cd8cbb
 - file: ..\src\config\sam_9x60_curiosity_hybrid_freertos\device_cache.h
