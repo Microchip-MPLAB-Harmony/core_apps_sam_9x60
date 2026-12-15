@@ -29,7 +29,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_9x60_curiosity_hybrid\ddram.ld
   hash: edbbe92f55903cea986840095598ace4461e382356fc5d3dae8caf9b7cb967d7
 - file: ..\src\config\sam_9x60_curiosity_hybrid\definitions.h
-  hash: fef0884ad29af6018078a69f135540e1781768966890f6dd88452cd3a18fbb22
+  hash: 8579a86b058da765e3b72d5b2c1dba4fe82bc50298ed1478f46786676a8111cb
 - file: ..\src\config\sam_9x60_curiosity_hybrid\device.h
   hash: edb0dd0930e37e97a58a5f44b8573abb8666ee76e005531f68e75e3727cd8cbb
 - file: ..\src\config\sam_9x60_curiosity_hybrid\device_cache.h
