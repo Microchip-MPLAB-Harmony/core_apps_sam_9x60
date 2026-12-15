@@ -1,13 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <configurationDescriptor version="65">
   <logicalFolder name="root" displayName="root" projectFiles="true">
-    <logicalFolder name="HeaderFiles"
-                   displayName="Header Files"
-                   projectFiles="true">
+    <logicalFolder name="HeaderFiles" displayName="Header Files" projectFiles="true">
       <logicalFolder name="config" displayName="config" projectFiles="true">
-        <logicalFolder name="sam_9x60_curiosity_hybrid"
-                       displayName="sam_9x60_curiosity_hybrid"
-                       projectFiles="true">
+        <logicalFolder name="sam_9x60_curiosity_hybrid" displayName="sam_9x60_curiosity_hybrid" projectFiles="true">
           <logicalFolder name="bsp" displayName="bsp" projectFiles="true">
             <itemPath>../src/config/sam_9x60_curiosity_hybrid/bsp/bsp.h</itemPath>
           </logicalFolder>
@@ -84,9 +80,7 @@
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="packs" displayName="packs" projectFiles="true">
-        <logicalFolder name="SAM9X60D6K_DFP"
-                       displayName="SAM9X60D6K_DFP"
-                       projectFiles="true">
+        <logicalFolder name="SAM9X60D6K_DFP" displayName="SAM9X60D6K_DFP" projectFiles="true">
           <logicalFolder name="component" displayName="component" projectFiles="true">
             <itemPath>../src/packs/SAM9X60D6K_DFP/component/adc.h</itemPath>
             <itemPath>../src/packs/SAM9X60D6K_DFP/component/aes.h</itemPath>
@@ -208,49 +202,35 @@
       </logicalFolder>
       <itemPath>../src/app.h</itemPath>
     </logicalFolder>
-    <logicalFolder name="ExternalFiles"
-                   displayName="Important Files"
-                   projectFiles="true">
-      <logicalFolder name="nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid"
-                     displayName="nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid"
-                     projectFiles="true">
-        <logicalFolder name="components" displayName="components" projectFiles="true">
-          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/dfp.yml</itemPath>
-          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/HarmonyCore.yml</itemPath>
-          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/core.yml</itemPath>
-          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/BSP_SAM_9X60_Curiosity_Hybrid.yml</itemPath>
-          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/stdio.yml</itemPath>
-          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/drv_nand_flash.yml</itemPath>
-          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/smc.yml</itemPath>
-          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/dbgu.yml</itemPath>
-        </logicalFolder>
+    <logicalFolder name="ExternalFiles" displayName="Important Files" projectFiles="true">
+      <logicalFolder name="nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid" displayName="nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid" projectFiles="true">
         <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/mcc-config.mc4</itemPath>
+        <logicalFolder name="components" displayName="components" projectFiles="true">
+          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/BSP_SAM_9X60_Curiosity_Hybrid.yml</itemPath>
+          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/core.yml</itemPath>
+          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/dbgu.yml</itemPath>
+          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/dfp.yml</itemPath>
+          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/drv_nand_flash.yml</itemPath>
+          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/HarmonyCore.yml</itemPath>
+          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/smc.yml</itemPath>
+          <itemPath>nand_flash_read_write_sam_9x60_curiosity_hybrid_sam_9x60_curiosity_hybrid/components/stdio.yml</itemPath>
+        </logicalFolder>
       </logicalFolder>
       <itemPath>Makefile</itemPath>
       <itemPath>../src/config/sam_9x60_curiosity_hybrid/pin_configurations.csv</itemPath>
     </logicalFolder>
-    <logicalFolder name="LibraryFiles"
-                   displayName="LibraryFiles"
-                   projectFiles="true">
+    <logicalFolder name="LibraryFiles" displayName="LibraryFiles" projectFiles="true">
     </logicalFolder>
-    <logicalFolder name="LinkerScript"
-                   displayName="Linker Files"
-                   projectFiles="true">
+    <logicalFolder name="LinkerScript" displayName="Linker Files" projectFiles="true">
       <logicalFolder name="config" displayName="config" projectFiles="true">
-        <logicalFolder name="sam_9x60_curiosity_hybrid"
-                       displayName="sam_9x60_curiosity_hybrid"
-                       projectFiles="true">
+        <logicalFolder name="sam_9x60_curiosity_hybrid" displayName="sam_9x60_curiosity_hybrid" projectFiles="true">
           <itemPath>../src/config/sam_9x60_curiosity_hybrid/ddram.ld</itemPath>
         </logicalFolder>
       </logicalFolder>
     </logicalFolder>
-    <logicalFolder name="SourceFiles"
-                   displayName="Source Files"
-                   projectFiles="true">
+    <logicalFolder name="SourceFiles" displayName="Source Files" projectFiles="true">
       <logicalFolder name="config" displayName="config" projectFiles="true">
-        <logicalFolder name="sam_9x60_curiosity_hybrid"
-                       displayName="sam_9x60_curiosity_hybrid"
-                       projectFiles="true">
+        <logicalFolder name="sam_9x60_curiosity_hybrid" displayName="sam_9x60_curiosity_hybrid" projectFiles="true">
           <logicalFolder name="bsp" displayName="bsp" projectFiles="true">
             <itemPath>../src/config/sam_9x60_curiosity_hybrid/bsp/bsp.c</itemPath>
           </logicalFolder>
@@ -319,8 +299,8 @@
       <toolsSet>
         <developmentServer>localhost</developmentServer>
         <targetDevice>SAM9X60D6K</targetDevice>
-        <targetHeader></targetHeader>
-        <targetPluginBoard></targetPluginBoard>
+        <targetHeader/>
+        <targetPluginBoard/>
         <platformTool>noID</platformTool>
         <languageToolchain>XC32</languageToolchain>
         <languageToolchainVersion>6.00</languageToolchainVersion>
@@ -341,7 +321,7 @@
         <loading>
           <useAlternateLoadableFile>false</useAlternateLoadableFile>
           <parseOnProdLoad>false</parseOnProdLoad>
-          <alternateLoadableFile></alternateLoadableFile>
+          <alternateLoadableFile/>
         </loading>
         <subordinates>
         </subordinates>
@@ -349,7 +329,7 @@
       <makeCustomizationType>
         <makeCustomizationPreStepEnabled>false</makeCustomizationPreStepEnabled>
         <makeUseCleanTarget>false</makeUseCleanTarget>
-        <makeCustomizationPreStep></makeCustomizationPreStep>
+        <makeCustomizationPreStep/>
         <makeCustomizationPostStepEnabled>true</makeCustomizationPostStepEnabled>
         <makeCustomizationPostStep>${MP_CC_DIR}/xc32-objcopy -O binary ${DISTDIR}/${PROJECTNAME}.${IMAGE_TYPE}.elf ${DISTDIR}/harmony.bin</makeCustomizationPostStep>
         <makeCustomizationPutChecksumInUserID>false</makeCustomizationPutChecksumInUserID>
@@ -373,8 +353,7 @@
         <property key="enable-unroll-loops" value="false"/>
         <property key="exclude-floating-point" value="false"/>
         <property key="expand-pragma-config" value="false"/>
-        <property key="extra-include-directories"
-                  value="../src;../src/config/sam_9x60_curiosity_hybrid;../src/packs/SAM9X60D6K_DFP"/>
+        <property key="extra-include-directories" value="../src;../src/config/sam_9x60_curiosity_hybrid;../src/packs/SAM9X60D6K_DFP"/>
         <property key="generate-16-bit-code" value="false"/>
         <property key="generate-micro-compressed-code" value="false"/>
         <property key="isolate-each-function" value="true"/>
@@ -494,8 +473,7 @@
         <property key="enable-unroll-loops" value="false"/>
         <property key="exceptions" value="true"/>
         <property key="exclude-floating-point" value="false"/>
-        <property key="extra-include-directories"
-                  value="../src;../src/config/sam_9x60_curiosity_hybrid;../src/packs/SAM9X60D6K_DFP"/>
+        <property key="extra-include-directories" value="../src;../src/config/sam_9x60_curiosity_hybrid;../src/packs/SAM9X60D6K_DFP"/>
         <property key="generate-16-bit-code" value="false"/>
         <property key="generate-micro-compressed-code" value="false"/>
         <property key="isolate-each-function" value="true"/>

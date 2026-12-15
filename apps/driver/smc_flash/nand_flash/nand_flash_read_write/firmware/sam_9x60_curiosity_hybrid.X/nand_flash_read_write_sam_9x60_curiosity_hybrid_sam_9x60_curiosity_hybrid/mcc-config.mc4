@@ -87,7 +87,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_9x60_curiosity_hybrid\peripheral\pio\plib_pio.h
   hash: 273e461ca0b4ff5759545905988f6a5176c1bab76d7fd3f98ab395d6e1dcb7e4
 - file: ..\src\config\sam_9x60_curiosity_hybrid\peripheral\smc\plib_smc.c
-  hash: 1f28dcd8acc1958435e58bb69915b70a73cc0b75c31e5b6cd82ad3dafb80819b
+  hash: e356a9b3d127ffa08183bec42fe3a0908855d470e235aee4406ce045b8e1e86e
 - file: ..\src\config\sam_9x60_curiosity_hybrid\peripheral\smc\plib_smc.h
   hash: b16b0a7fd5d4ba044a32b3bfdf9221553ed6e9880ea807515905972bd073ab35
 - file: ..\src\config\sam_9x60_curiosity_hybrid\peripheral\xdmac\plib_xdmac.c
