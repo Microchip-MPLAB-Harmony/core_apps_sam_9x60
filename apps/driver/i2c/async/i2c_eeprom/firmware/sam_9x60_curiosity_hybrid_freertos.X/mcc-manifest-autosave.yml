@@ -2,7 +2,7 @@
 
 manifest_file_version: 1.0.0
 project: i2c_eeprom_async_sam_9x60_cHybrid_freertos
-creation_date: 2026-11-25T15:38:38.878+05:30[Asia/Calcutta]
+creation_date: 2026-12-15T14:07:21.187+05:30[Asia/Calcutta]
 operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.35
@@ -19,6 +19,6 @@ device_library: {library_class: com.microchip.mcc.harmony.Harmony3Library, name:
 packs: {name: SAM9X6_DFP, version: 1.16.283}
 modules:
 - {name: core, type: HARMONY, version: v3.17.1}
-- {name: csp, type: HARMONY, version: v3.26.1}
+- {name: csp, type: HARMONY, version: v3.26.2}
 - {name: FreeRTOS-Kernel, type: HARMONY, version: V11.1.0}
 - {name: bsp, type: HARMONY, version: v3.26.0}
