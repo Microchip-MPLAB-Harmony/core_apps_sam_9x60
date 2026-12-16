@@ -157,9 +157,8 @@ static void PMECC_Initialize( void )
                         | PMECC_CFG_BCH_ERR(0x1U)
                         | PMECC_CFG_AUTO_Msk
                         ;
-    // Spare area size register = 2 (reserved for Bad block marker used in the NAND Flash Driver) + 56 - 1 = 57
-    // Spare area layout: Spare byte 0 - 1  Bad block marker (left out of the ECC), PMECC_SADDR (2) - PMECC_EADDR (57) (ECC, 56)
-    PMECC_REGS->PMECC_SAREA = PMECC_SAREA_SPARESIZE( 57U );
+    // Spare area size register
+    PMECC_REGS->PMECC_SAREA = PMECC_SAREA_SPARESIZE( 57U ); // 56 bytes
     // Start address register
     PMECC_REGS->PMECC_SADDR = 2;
     // End address register
@@ -180,15 +179,13 @@ void PMECC_DataPhaseStart(bool writeEnable)
 
     if (writeEnable)
     {
-        PMECC_REGS->PMECC_CFG = (PMECC_REGS->PMECC_CFG & ~(PMECC_CFG_PAGESIZE_Msk | PMECC_CFG_BCH_ERR_Msk | PMECC_CFG_NANDWR_Msk))
-		                    | PMECC_CFG_PAGESIZE(0x3U)
+        PMECC_REGS->PMECC_CFG = PMECC_CFG_PAGESIZE(0x3U)
                             | PMECC_CFG_BCH_ERR(0x1U)
                             | PMECC_CFG_NANDWR_Msk;
     }
     else
     {
-        PMECC_REGS->PMECC_CFG = (PMECC_REGS->PMECC_CFG & ~(PMECC_CFG_PAGESIZE_Msk | PMECC_CFG_BCH_ERR_Msk | PMECC_CFG_AUTO_Msk))
-		                    | PMECC_CFG_PAGESIZE(0x3U)
+        PMECC_REGS->PMECC_CFG = PMECC_CFG_PAGESIZE(0x3U)
                             | PMECC_CFG_BCH_ERR(0x1U)
                             | PMECC_CFG_AUTO_Msk;
     }

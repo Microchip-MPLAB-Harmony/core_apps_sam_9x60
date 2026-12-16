@@ -27,7 +27,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_9x60_curiosity_hybrid\ddram.ld
   hash: edbbe92f55903cea986840095598ace4461e382356fc5d3dae8caf9b7cb967d7
 - file: ..\src\config\sam_9x60_curiosity_hybrid\definitions.h
-  hash: 657af4333cad1713516db6b5bd3345348d789383f76a4c878097ea58af8b3a95
+  hash: 8724bcc7af3bcad3acfa20173b611cd47ee441aea53aee737e056de824aa342b
 - file: ..\src\config\sam_9x60_curiosity_hybrid\device.h
   hash: edb0dd0930e37e97a58a5f44b8573abb8666ee76e005531f68e75e3727cd8cbb
 - file: ..\src\config\sam_9x60_curiosity_hybrid\device_cache.h
@@ -87,7 +87,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\sam_9x60_curiosity_hybrid\peripheral\pio\plib_pio.h
   hash: 273e461ca0b4ff5759545905988f6a5176c1bab76d7fd3f98ab395d6e1dcb7e4
 - file: ..\src\config\sam_9x60_curiosity_hybrid\peripheral\smc\plib_smc.c
-  hash: e356a9b3d127ffa08183bec42fe3a0908855d470e235aee4406ce045b8e1e86e
+  hash: 1f28dcd8acc1958435e58bb69915b70a73cc0b75c31e5b6cd82ad3dafb80819b
 - file: ..\src\config\sam_9x60_curiosity_hybrid\peripheral\smc\plib_smc.h
   hash: b16b0a7fd5d4ba044a32b3bfdf9221553ed6e9880ea807515905972bd073ab35
 - file: ..\src\config\sam_9x60_curiosity_hybrid\peripheral\xdmac\plib_xdmac.c
