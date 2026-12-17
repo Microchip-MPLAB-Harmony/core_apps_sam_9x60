@@ -9,9 +9,10 @@ dependency:
   type: module
   version: ''
 - dependencyPackage: ''
+  devMode: true
   name: FreeRTOS-Kernel
   type: package
-  version: V11.3.3
+  version: V11.1.0
 - dependencyPackage: ''
   name: core
   type: package

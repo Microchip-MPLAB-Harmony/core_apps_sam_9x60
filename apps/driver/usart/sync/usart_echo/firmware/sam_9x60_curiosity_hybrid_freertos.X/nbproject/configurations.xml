@@ -233,24 +233,19 @@
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"
                    projectFiles="true">
-      <logicalFolder name="sam_9x60_curiosity_hybrid_freertos_default"
-                     displayName="sam_9x60_curiosity_hybrid_freertos_default"
-                     projectFiles="true">
-        <itemPath>sam_9x60_curiosity_hybrid_freertos_default/mcc-config.mc4</itemPath>
-      </logicalFolder>
       <logicalFolder name="usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos"
                      displayName="usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos"
                      projectFiles="true">
         <logicalFolder name="components" displayName="components" projectFiles="true">
-          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/BSP_SAM_9X60_Curiosity_Hybrid.yml</itemPath>
-          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/dbgu.yml</itemPath>
-          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/FreeRTOS.yml</itemPath>
-          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/pit.yml</itemPath>
-          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/core.yml</itemPath>
           <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/drv_usart_0.yml</itemPath>
+          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/dbgu.yml</itemPath>
+          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/core.yml</itemPath>
           <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/dfp.yml</itemPath>
-          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/HarmonyCore.yml</itemPath>
+          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/BSP_SAM_9X60_Curiosity_Hybrid.yml</itemPath>
+          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/pit.yml</itemPath>
           <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/drv_usart.yml</itemPath>
+          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/HarmonyCore.yml</itemPath>
+          <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/components/FreeRTOS.yml</itemPath>
         </logicalFolder>
         <itemPath>usart_echo_sync_sam_9x60_curiosity_hybrid_freertos_sam_9x60_curiosity_hybrid_freertos/mcc-config.mc4</itemPath>
       </logicalFolder>
