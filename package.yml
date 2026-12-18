@@ -1,7 +1,7 @@
 package:
   format-version: "1.0.0"
   name: "core_apps_sam_9x60"
-  version: "v3.7.0"
+  version: "v3.8.0"
   type: "application"
   status: "production"
   required: false
@@ -10,3 +10,6 @@ package:
     - name: "core"
       type: "package"
       version: "v3.17.1"
+    - name: "bsp"
+      type: "package"
+      version: "v3.27.0"
